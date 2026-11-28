@@ -111,7 +111,6 @@ cpgignore() {
             printf "To write this file, with preset gitignore settings, type 'writegignore'\n"
         fi
     else
-        # mapfile -t gignores < <(ls "/$HOME/gignore")
         # Look for the user-specified file
         # (Has to be whole line, or otherwise it would let partial matches past)
         if grep -q "^$1$" <(ls "$gi_dir"); then
